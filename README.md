@@ -20,9 +20,6 @@ I build backend services and machine learning tools, with a focus on AI engineer
 | **[Baku Air Quality](https://github.com/fardiab/baku-air-quality)** | Built an **AI agent** that calls tools to retrieve station readings, generate 24-hour PM2.5 forecasts with XGBoost, and explain predictions with SHAP. Adding weather forecasts cut mean absolute error by 25% in an eight-week backtest. |
 | **[Real-Time Coin Tracker](https://github.com/fardiab/real-time-coin-task)** | Streams USD prices for Bitcoin, Ethereum, and BNB over WebSockets using FastAPI and CoinGecko. |
 | **[Education Init](https://github.com/fardiab/Education-Init)** | Registers students and teachers, issues JWTs, and checks role-based access with Spring Security and PostgreSQL. |
-| **[Posts API](https://github.com/fardiab/FastApi)** | Provides FastAPI endpoints for creating, listing, and deleting posts, with token-based authentication. |
-| **[Tweet Rescue](https://github.com/fardiab/Tweet-Rescue)** | Organizes tweets by district in Baku so readers can browse local posts in a Django app. |
-| **[Docker Flask](https://github.com/fardiab/Docker-Flask)** | Runs Flask and Redis with Docker Compose to count page visits. |
 | **[Game Project](https://github.com/fardiab/Game-Project)** | Simulates match setup, equipment customization, and scoring in a Python terminal. UML diagrams show how the classes interact. |
 
 ## Get in touch
