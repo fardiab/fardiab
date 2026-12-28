@@ -1,6 +1,6 @@
 # Hey, I'm Fardi
 
-I'm Fardi Abdullazade, a Python developer based in Poland. I build backend services and machine learning tools. Two questions I've explored recently are how to forecast air pollution in Baku and which machines a technician should inspect first.
+I build backend services and machine learning tools, with a focus on AI engineering.
 
 ## Stack
 
