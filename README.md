@@ -17,7 +17,7 @@ I build backend services and machine learning tools, with a focus on AI engineer
 | **MigrationPro** | Built and maintained Shopify GraphQL integrations and data migration workflows that increased the successful migration rate by 25%. |
 | **GemZA Group** | Built and integrated Odoo modules that reduced manual administrative work by 40%. Automated workflows with Celery and connected third-party APIs. |
 | **[Predictive Maintenance](https://github.com/fardiab/predictive-maintenance)** | Ranks 100 machines for daily inspection. With two inspections per day, a Random Forest flagged 122 of 168 failure cases in a 91-day backtest. |
-| **[Baku Air Quality](https://github.com/fardiab/baku-air-quality)** | Forecasts PM2.5 at a Baku monitoring station 24 hours ahead. Adding weather forecasts reduced mean absolute error by 25% in an eight-week backtest. |
+| **[Baku Air Quality](https://github.com/fardiab/baku-air-quality)** | Built an **AI agent** that calls tools to retrieve station readings, generate 24-hour PM2.5 forecasts with XGBoost, and explain predictions with SHAP. Adding weather forecasts cut mean absolute error by 25% in an eight-week backtest. |
 | **[Real-Time Coin Tracker](https://github.com/fardiab/real-time-coin-task)** | Streams USD prices for Bitcoin, Ethereum, and BNB over WebSockets using FastAPI and CoinGecko. |
 | **[Education Init](https://github.com/fardiab/Education-Init)** | Registers students and teachers, issues JWTs, and checks role-based access with Spring Security and PostgreSQL. |
 | **[Posts API](https://github.com/fardiab/FastApi)** | Provides FastAPI endpoints for creating, listing, and deleting posts, with token-based authentication. |
